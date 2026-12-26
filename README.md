@@ -168,3 +168,7 @@ geeks-shop/
 **Viviana Pérez** — SDET | QA Automation Engineer | AI Quality & Security Engineering
 
 [GitHub portfolio](https://github.com/ViviDickens)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
